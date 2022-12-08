@@ -1,0 +1,3 @@
+[BestCryptos](BestCryptos.io) is a cryptos valuation website that automatically rates cryptos based on its current price and growth history. We provide clarity on our scores and offer insights into where specific cryptos are succeeding. 
+
+BestCryptos obtains data from multiple sources and runs it through our algorithm to automatically score cryptos. Our scoring is transparent as users can see our metrics as well as how each individual coin is performing.
